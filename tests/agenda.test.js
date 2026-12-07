@@ -67,7 +67,7 @@ t('código de WhatsApp ida y vuelta (con acentos)', () => {
   assert.ok(txt.includes('José Ñandú') && txt.includes('*Total estimado:*'));
   const back = S.normCita(M.decodificar('hola\n' + txt));
   assert.strictEqual(back.nombre, 'José Ñandú'); assert.strictEqual(back.notas, 'Sin prisa 🙂'); assert.strictEqual(back.hora, '12:00');
-  assert.ok(M.waNegocio(txt).startsWith('https://wa.me/525512345678?text='));
+  assert.ok(M.waNegocio(txt).startsWith('https://wa.me/528123773646?text='));
   assert.ok(M.ics(c).includes('DTSTART:' + iso.replace(/-/g, '') + 'T120000'));
 });
 console.log(`\n${n} pruebas OK`);

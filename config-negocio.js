@@ -25,7 +25,7 @@ window.CONFIG_NEGOCIO = {
   /* ---------- Contacto ---------- */
   // Número que RECIBE las solicitudes: código de país + 10 dígitos, solo números.
   // México: 52 + número a 10 dígitos (ej. 525512345678).
-  whatsapp: "525512345678",
+  whatsapp: "528123773646",
   codigoPais: "52",                       // para recordatorios a los clientes
   direccion: "Av. Insurgentes Sur 1234, Col. Del Valle, CDMX",
   mapsUrl: "https://maps.google.com/?q=Av.+Insurgentes+Sur+1234+CDMX",
